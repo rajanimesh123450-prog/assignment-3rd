@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, a web development student. About me, projects, skills and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="logo"><a href="#top">Your Name</a></p>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Hi, I'm Your Name. I build clean, responsive websites.</h1>
+      <p>I am a web development student who enjoys turning ideas into simple, fast and accessible pages with HTML, CSS and JavaScript.</p>
+      <p>
+        <a class="button" href="#projects">See my projects</a>
+        <a class="button" href="#contact">Contact me</a>
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+
+      <figure class="profile">
+        <img src="images/profile.svg" alt="Portrait placeholder of Your Name, a web developer" width="300" height="300">
+        <figcaption>Your Name, Web Developer</figcaption>
+      </figure>
+
+      <div class="about-text">
+        <p>I am a second-year computer science student learning front-end development. I like building things I can see and click, and I am always improving how my pages look on phones and laptops.</p>
+        <p>Outside coding, I enjoy reading about design and helping classmates with their assignments.</p>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">View my GitHub profile</a></p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article class="project">
+        <h3>Online Learning Platform</h3>
+        <p>A responsive landing page for a course website with filters, pricing plans and a contact form.</p>
+        <ul class="project-tech">
+          <li>HTML5</li>
+          <li>CSS3 Grid and Flexbox</li>
+          <li>JavaScript</li>
+        </ul>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">View project on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Console Quiz Game</h3>
+        <p>A quiz that runs in the browser console, checks answers and keeps score using loops and functions.</p>
+        <ul class="project-tech">
+          <li>JavaScript</li>
+          <li>Arrays and loops</li>
+        </ul>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">View project on GitHub</a></p>
+      </article>
+
+      <article class="project">
+        <h3>Personal Portfolio</h3>
+        <p>This one-page site, built with semantic HTML so it is easy to style and extend later.</p>
+        <ul class="project-tech">
+          <li>Semantic HTML5</li>
+          <li>Accessibility</li>
+        </ul>
+        <p><a href="#top">Back to top of this site</a></p>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills and tools</h2>
+
+      <table>
+        <caption>Technologies I use, grouped by category</caption>
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Tool</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="3">Front-end</th>
+            <td>HTML5</td>
+            <td>Advanced</td>
+          </tr>
+          <tr>
+            <td>CSS3 (Flexbox, Grid)</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <th scope="row" rowspan="2">Tools</th>
+            <td>Git and GitHub</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>VS Code</td>
+            <td>Advanced</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Have a question or a project in mind? Send me a message. You can also email me at <a href="mailto:yourname@example.com">yourname@example.com</a>.</p>
+
+      <form action="mailto:yourname@example.com" method="post" enctype="text/plain">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="e.g. Riya Singh" required>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+        </p>
+        <p><button type="submit">Send message</button></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </nav>
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
